@@ -1,0 +1,12 @@
+.mystyle {
+    color: white;
+    font-weight: bold;
+    font-size: 20pt;
+    /*center of screen */
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+`
